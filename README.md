@@ -43,3 +43,6 @@ rated range. Avoid noisy, unregulated wall AC-DC adapters; use a
 low-noise supply or the aircraft power system.
 
 [Documentation history](CHANGELOG.md)
+
+- [Firmware](firmware/README.md) — Current firmware version, flashing
+  instructions, protocol notes, and download.
