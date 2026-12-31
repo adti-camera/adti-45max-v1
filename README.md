@@ -21,6 +21,14 @@ The ADTi 45MAX V1 is an ADTi self-developed 45 MP full-frame camera module using
 
 Full data: [Camera specifications](specifications/adti-45max-v1-specifications.md)
 
+## Trigger and parameter settings
+
+- PWM triggering directly from the flight controller
+- GPIO triggering directly from the flight controller
+- MAVLink control and triggering via serial connection to the flight controller
+
+Set parameters with ADTi Camera Assistant, or in QGroundControl via the POS/CONTROL module.
+
 ## Documentation
 
 | Task | Resource |
